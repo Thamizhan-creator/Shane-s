@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Chellam❤️</title>
+    <meta name="description" content="A special birthday surprise for the most beautiful person in my life">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════ CINEMATIC LOADING SCREEN ═══════════════ -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-heart-container">
+                <div class="loading-heart">❤️</div>
+            </div>
+            <div class="loading-text-wrapper">
+                <p class="loading-text" id="loading-text-1">Loading your love story...</p>
+                <p class="loading-text" id="loading-text-2">Searching memories...</p>
+                <p class="loading-text" id="loading-text-3">Loading smiles...</p>
+                <p class="loading-text" id="loading-text-4">Preparing birthday surprise...</p>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loading-bar"></div>
+            </div>
+            <p class="loading-reveal" id="loading-reveal">Happy Birthday Chellam ❤️</p>
+        </div>
+    </div>
+
+    <!-- ═══════════════ MUSIC CONTROL ═══════════════ -->
+    <button id="music-btn" class="music-btn" title="Toggle Music">
+        <span class="music-icon">🎵</span>
+        <span class="music-bars">
+            <span></span><span></span><span></span><span></span>
+        </span>
+    </button>
+
+    <!-- ═══════════════ FLOATING HEARTS CONTAINER ═══════════════ -->
+    <div id="hearts-container"></div>
+    <div id="sparkles-container"></div>
+
+    <!-- ═══════════════ SECTION 1: LANDING PAGE ═══════════════ -->
+    <section id="landing" class="section landing-section">
+        <div class="landing-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="landing-content">
+            <div class="birthday-badge">🎂 Happy Birthday 🎂</div>
+            <h1 class="landing-title">
+                <span class="title-line">Happy Birthday</span>
+                <span class="title-highlight">Adiye Pondati ❤️</span>
+            </h1>
+            <p class="landing-subtitle">
+                Today is not just a special day,<br>
+                because the most beautiful person in my life was born today.
+            </p>
+            <div class="birthday-date">📅 29 • 04 • 2026</div>
+            <button class="surprise-btn" id="open-surprise-btn">
+                <span class="btn-sparkle">✨</span>
+                Open Your Surprise 🎁
+                <span class="btn-sparkle">✨</span>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SECTION 2: OUR STORY ═══════════════ -->
+    <section id="our-story" class="section story-section">
+        <div class="section-header">
+            <span class="section-icon">💑</span>
+            <h2 class="section-title">Our Beautiful Story</h2>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" data-animate="left">
+                <div class="timeline-dot">
+                    <span>🌟</span>
+                </div>
+                <div class="timeline-card glass-card">
+                    <h3>The Day We Met</h3>
+                    <p>That was the day my life became more colorful. I didn't know then that you would become the most
+                        important person in my life.</p>
+                    <div class="card-decoration"></div>
+                </div>
+            </div>
+            <div class="timeline-item" data-animate="right">
+                <div class="timeline-dot">
+                    <span>🌟</span>
+                </div>
+                <div class="timeline-card glass-card">
+                    <h3>Our First Memory</h3>
+                    <p>Every small moment with you became a memory I never want to forget.</p>
+                    <div class="card-decoration"></div>
+                </div>
+            </div>
+            <div class="timeline-item" data-animate="left">
+                <div class="timeline-dot">
+                    <span>🌟</span>
+                </div>
+                <div class="timeline-card glass-card">
+                    <h3>Today</h3>
+                    <p>And today I just want to thank life for giving me you.</p>
+                    <div class="card-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SECTION 3: PHOTO GALLERY ═══════════════ -->
+    <section id="gallery" class="section gallery-section">
+        <div class="section-header">
+            <span class="section-icon">📸</span>
+            <h2 class="section-title">Our Favorite Memories</h2>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="gallery-grid">
+            <div class="polaroid" data-animate="zoom">
+                <div class="polaroid-frame">
+                    <img src="images/photo1.jpg" alt="Our Memory 1" loading="lazy">
+                </div>
+                <p class="polaroid-caption">My Beautiful Pondati ❤️</p>
+            </div>
+            <div class="polaroid" data-animate="zoom">
+                <div class="polaroid-frame">
+                    <img src="images/photo2.jpg" alt="Our Memory 2" loading="lazy">
+                </div>
+                <p class="polaroid-caption">Always Stunning 💛</p>
+            </div>
+            <div class="polaroid" data-animate="zoom">
+                <div class="polaroid-frame">
+                    <img src="images/photo3.jpg" alt="Our Memory 3" loading="lazy">
+                </div>
+                <p class="polaroid-caption">Your Smile is Magic ✨</p>
+            </div>
+            <div class="polaroid" data-animate="zoom">
+                <div class="polaroid-frame">
+                    <img src="images/photo4.jpg" alt="Our Memory 4" loading="lazy">
+                </div>
+                <p class="polaroid-caption">Beautiful Moments 🌸</p>
+            </div>
+            <div class="polaroid" data-animate="zoom">
+                <div class="polaroid-frame">
+                    <img src="images/photo5.jpg" alt="Our Memory 5" loading="lazy">
+                </div>
+                <p class="polaroid-caption">My Everything 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SECTION 4: REASONS I LOVE YOU ═══════════════ -->
+    <section id="reasons" class="section reasons-section">
+        <div class="section-header">
+            <span class="section-icon">❤️</span>
+            <h2 class="section-title">Reasons I Love You</h2>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="reasons-grid">
+            <div class="reason-card glass-card" data-animate="flip">
+                <div class="reason-number">1</div>
+                <div class="reason-icon">😊</div>
+                <p>Your smile makes my worst days better.</p>
+            </div>
+            <div class="reason-card glass-card" data-animate="flip">
+                <div class="reason-number">2</div>
+                <div class="reason-icon">💫</div>
+                <p>You understand me like no one else.</p>
+            </div>
+            <div class="reason-card glass-card" data-animate="flip">
+                <div class="reason-number">3</div>
+                <div class="reason-icon">🌸</div>
+                <p>Your kindness makes you even more beautiful.</p>
+            </div>
+            <div class="reason-card glass-card" data-animate="flip">
+                <div class="reason-number">4</div>
+                <div class="reason-icon">🌈</div>
+                <p>You make my life happier.</p>
+            </div>
+            <div class="reason-card glass-card" data-animate="flip">
+                <div class="reason-number">5</div>
+                <div class="reason-icon">🏠</div>
+                <p>Being with you feels like home.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SECTION 5: LOVE LETTER ═══════════════ -->
+    <section id="love-letter" class="section letter-section">
+        <div class="section-header">
+            <span class="section-icon">💌</span>
+            <h2 class="section-title">A Letter For You</h2>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="letter-container glass-card" data-animate="unfold">
+            <div class="letter-stamp">💌</div>
+            <div class="letter-content">
+                <p class="letter-greeting">My Love,</p>
+                <p>On this special day I just want to remind you how important you are to me.</p>
+                <p>You are the reason behind my smiles, my happiness, and many beautiful moments in my life.</p>
+                <p>Every moment with you feels special, and I feel lucky to have you in my life.</p>
+                <p>I hope this birthday brings you as much happiness as you bring into my life every day.</p>
+                <p class="letter-closing">Happy Birthday Pondati ❤️</p>
+                <p class="letter-signature">Forever Yours 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SECTION 6: FINAL SURPRISE ═══════════════ -->
+    <section id="final-surprise" class="section final-section">
+        <div class="final-content">
+            <div class="final-text" data-animate="fade">
+                <p class="final-line">You are my today,</p>
+                <p class="final-line">my tomorrow,</p>
+                <p class="final-line">and my forever ❤️</p>
+            </div>
+            <button class="final-surprise-btn" id="final-surprise-btn">
+                <span>✨</span>
+                Click for Your Final Surprise 🎁
+                <span>✨</span>
+            </button>
+            <div class="final-reveal" id="final-reveal">
+                <h2 class="reveal-text">I Love You Forever 💍</h2>
+                <div class="reveal-hearts">
+                    <span>❤️</span><span>💕</span><span>💖</span><span>💗</span><span>💝</span>
+                </div>
+            </div>
+        </div>
+        <canvas id="fireworks-canvas"></canvas>
+        <div id="confetti-container"></div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <p>Made with ❤️ just for you</p>
+    </footer>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="remo-love-bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

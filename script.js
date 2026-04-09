@@ -128,8 +128,8 @@ document.addEventListener('DOMContentLoaded', () => {
         bgMusic.play().catch(() => {});
         musicBtn.classList.add('playing');
 
-        // Smooth scroll to Our Story
-        document.getElementById('our-story').scrollIntoView({ behavior: 'smooth' });
+        // Smooth scroll to Gallery
+        document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
     });
 
 
@@ -148,21 +148,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // Observe timeline items
-    document.querySelectorAll('.timeline-item').forEach((item, i) => {
-        item.style.transitionDelay = (i * 0.2) + 's';
-        observer.observe(item);
-    });
-
     // Observe polaroid photos
     document.querySelectorAll('.polaroid').forEach((item, i) => {
         item.style.transitionDelay = (i * 0.15) + 's';
-        observer.observe(item);
-    });
-
-    // Observe reason cards
-    document.querySelectorAll('.reason-card').forEach((item, i) => {
-        item.style.transitionDelay = (i * 0.12) + 's';
         observer.observe(item);
     });
 

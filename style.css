@@ -5,27 +5,27 @@
 
 /* ── CSS VARIABLES ── */
 :root {
-    --pink-light: #fce4ec;
-    --pink: #f8bbd0;
-    --pink-deep: #e91e63;
-    --pink-glow: #ff4081;
-    --lavender-light: #f3e5f5;
-    --lavender: #ce93d8;
-    --lavender-deep: #9c27b0;
-    --gold: #ffd54f;
-    --gold-deep: #ffb300;
+    --pink-light: #fff0f5;
+    --pink: #ffb6c1;
+    --pink-deep: #ff69b4;
+    --pink-glow: #ff1493;
+    --lavender-light: #ffffff;
+    --lavender: #ffe4e1;
+    --lavender-deep: #ffb6c1;
+    --gold: #ffd700;
+    --gold-deep: #daa520;
     --gold-glow: #fff8e1;
-    --rose: #ff6b6b;
+    --rose: #ffc0cb;
     --white: #ffffff;
-    --cream: #fff9f0;
+    --cream: #fffaf0;
     --text-dark: #4a2040;
     --text-soft: #7b5e7b;
-    --glass-bg: rgba(255, 255, 255, 0.15);
-    --glass-border: rgba(255, 255, 255, 0.3);
-    --glass-shadow: rgba(233, 30, 99, 0.15);
-    --gradient-romantic: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #e8eaf6 100%);
-    --gradient-sunset: linear-gradient(135deg, #f8bbd0 0%, #ce93d8 50%, #b39ddb 100%);
-    --gradient-warm: linear-gradient(135deg, #ffd54f 0%, #ff8a80 50%, #ea80fc 100%);
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --glass-shadow: rgba(255, 105, 180, 0.15);
+    --gradient-romantic: linear-gradient(135deg, #fff0f5 0%, #ffffff 50%, #fffaf0 100%);
+    --gradient-sunset: linear-gradient(135deg, #ffb6c1 0%, #ffd700 50%, #ffffff 100%);
+    --gradient-warm: linear-gradient(135deg, #ffd700 0%, #ffb6c1 50%, #fffaf0 100%);
 }
 
 /* ── RESET & BASE ── */
